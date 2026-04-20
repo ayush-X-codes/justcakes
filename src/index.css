@@ -1,0 +1,32 @@
+/* index.css or global.css */
+
+@import url('https://fonts.googleapis.com/css2?family=Geist:wght@100..900&display=swap');
+/* index.css OR global.css */
+:root {
+  --background: #ffffff;
+  --foreground: #1a1a1a;
+
+  --primary: #6b2c2c;
+  --primary-foreground: #ffffff;
+
+  --secondary: #f5f5f5;
+  --secondary-foreground: #1a1a1a;
+
+  --accent: #f8e8e8;
+  --accent-foreground: #6b2c2c;
+
+  --muted-foreground: #666666;
+
+  --border: #e5e5e5;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Geist", sans-serif;
+}
+

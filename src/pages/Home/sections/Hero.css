@@ -1,0 +1,177 @@
+/* Section */
+.hero {
+  padding: 80px 16px;
+}
+
+/* Container */
+.hero-container {
+  max-width: 1120px;
+  margin: 0 auto;
+}
+
+/* Grid */
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 48px;
+  align-items: center;
+}
+
+@media (min-width: 768px) {
+  .hero-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Text Content */
+.hero-content {
+  display: flex;
+  flex-direction: column;
+}
+
+/* Title */
+.hero-title {
+  font-size: 48px;
+  font-weight: 700;
+  color: var(--foreground);
+  margin-bottom: 24px;
+  line-height: 1.2;
+  font-family: "Geist", sans-serif;
+}
+
+@media (min-width: 768px) {
+  .hero-title {
+    font-size: 60px;
+  }
+}
+
+/* Highlight */
+.text-primary {
+  color: var(--primary);
+}
+
+/* Description */
+.hero-description {
+  font-size: 20px;
+  color: var(--muted-foreground);
+  margin-bottom: 32px;
+  line-height: 1.6;
+  font-family: "Geist", sans-serif;
+}
+
+/* Buttons */
+.hero-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-bottom: 32px;
+}
+
+@media (min-width: 640px) {
+  .hero-buttons {
+    flex-direction: row;
+  }
+}
+
+/* Buttons style */
+.btn-primary {
+  background: var(--primary);
+  color: var(--primary-foreground);
+  padding: 12px 20px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-family: "Geist", sans-serif;
+}
+
+.btn-primary:hover {
+  opacity: 0.9;
+}
+
+.btn-outline {
+  background: transparent;
+  color: var(--foreground);
+  border: 1px solid var(--border);
+  padding: 12px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-family: "Geist", sans-serif;
+}
+
+.btn-outline:hover {
+  background: var(--accent);
+}
+
+/* Stats */
+.stats {
+  display: flex;
+  gap: 32px;
+  padding-top: 32px;
+  border-top: 1px solid var(--border);
+}
+
+.stat-item {
+  display: flex;
+  flex-direction: column;
+}
+
+.stat-rating {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 4px;
+}
+
+.star-icon {
+  color: var(--primary);
+  fill: var(--primary);
+}
+
+.stat-value {
+  font-weight: 700;
+  font-size: 24px;
+  color: var(--foreground);
+}
+
+.stat-label {
+  font-size: 14px;
+  color: var(--muted-foreground);
+}
+
+/* Image Container */
+.hero-image {
+  position: relative;
+  height: 384px;
+  min-height: 384px;
+  border-radius: 16px;
+  overflow: hidden;
+}
+
+/* Image */
+.hero-img {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  top: 0;
+  left: 0;
+}
+
+/* Gradient Overlay */
+.hero-image::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to bottom right,
+    color-mix(in srgb, var(--primary) 20%, transparent),
+    color-mix(in srgb, var(--accent) 20%, transparent)
+  );
+}
+
+/* Mobile spacing */
+@media (max-width: 768px) {
+  .hero-image {
+    margin-top: 24px;
+  }
+}
